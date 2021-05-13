@@ -1,4 +1,3 @@
-Welcome To Buyie App
 
 How to Use:
 * First, you have the listings page where you can see all the listings in your area.
@@ -11,4 +10,9 @@ How to Use:
 > * Standard Shipping
 > * Street Driver
 
+
+![](https://github.com/MichaelDonellan/SA1-Buyie-App/blob/main/Images%20for%20Wiki/How%20To%20Create%20A%20Listing.PNG?raw=true)
+How to Create a Listing
+* Click the 'Create a listing' button on the home page.
+* Fill in the details for your listing.
 
