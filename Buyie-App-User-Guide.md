@@ -45,6 +45,6 @@ How to Use:
 
 * Click 'Buy Now' on an item you are interested in.
 * Make sure you are logged in.
-* You can then select a shipping option/
+* You can then select a shipping option.
 
 ![](https://github.com/Michae.Donellan/SA1-Buyie-App/blob/main/Images%20for%20Wiki/How%20To%20Select%20Shipping.PNG?raw=true)
