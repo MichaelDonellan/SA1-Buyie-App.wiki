@@ -25,6 +25,8 @@ How to Create an Account
 * Click the 'Login' button on the home page.
 * then click 'Don't have an account yet!'.
 * Fill out your details for the app.
- 
+* Click the 'Register' button a the bottom to create an account.
 
 ![](https://github.com/MichaelDonellan/SA1-Buyie-App/blob/main/Images%20for%20Wiki/How%20To%20Make%20A%20Account%202.PNG?raw=true)
+
+***
