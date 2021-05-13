@@ -10,10 +10,17 @@ How to Use:
 > * Standard Shipping
 > * Street Driver
 
+**FAQ**
 
 ![](https://github.com/MichaelDonellan/SA1-Buyie-App/blob/main/Images%20for%20Wiki/How%20To%20Create%20A%20Listing.PNG?raw=true)
 
 How to Create a Listing
 * Click the 'Create a listing' button on the home page.
 * Fill in the details for your listing.
+* Click the 'Create a listing' button a the bottom to publish your listing.
+
+![](https://github.com/MichaelDonellan/SA1-Buyie-App/blob/main/Images%20for%20Wiki/How%20To%20Make%20A%20Account%202.PNG?raw=true)
+
+How to Create an Account
+* 
 
